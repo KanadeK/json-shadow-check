@@ -1,0 +1,4 @@
+{
+  "service": {"timeout": 10},
+  "replicas": [{"name": "east"}, {"name": "west"}]
+}

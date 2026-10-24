@@ -1,0 +1,9 @@
+name: Feature request
+description: Describe a concrete workflow the tool cannot handle
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow and current workaround
+    validations:
+      required: true

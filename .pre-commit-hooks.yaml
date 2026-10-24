@@ -1,0 +1,5 @@
+- id: json-shadow-check
+  name: Locate repeated JSON members
+  entry: json-shadow-check
+  language: python
+  types: [json]
